@@ -8,6 +8,7 @@ the steps to follow:
 * Pull the repository
 * Add your files to the static assets folder **/static/packages**
 * Add a yaml file with metadata in the content folder **/content/projects**
+* Don't forget to **reference your files** in the yaml otherwise they won't show up on the project page!
 * Submit a pull request so I can merge your changes in the master branch
 
 About the yaml, here is an example with some fields (https://github.com/bparticle/er301-hub/blob/master/content/projects/accents.yaml) Not all of them are required, but the more the merrier I should think. Some fields have not been used yet, like the youtube links. Nevertheless, if you add them they will be used at some point.
