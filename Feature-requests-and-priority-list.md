@@ -5,6 +5,7 @@ This list is fed from the OD forum's thread [package-management-distribution-org
 
 * Make categories and units searchable on the home page
 * Add markdown pages for separate unit instructions
+* Color code the different files available in a project on the project overview and in the download section
 * Link other repositories to track releases (ER-301 firmware, other developer's releases, etc.)
 * Add YT video's to the project layout
 
