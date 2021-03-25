@@ -11,7 +11,7 @@ the steps to follow:
 * Don't forget to **reference your files** in the yaml otherwise they won't show up on the project page!
 * Submit a pull request so I can merge your changes in the master branch
 
-About the yaml, here is an example with some fields (https://github.com/bparticle/er301-hub/blob/master/content/projects/accents.md) Not all of them are required, but the more the merrier I should think. Some fields have not been used yet, like the youtube links. Nevertheless, if you add them they will be used at some point.
+About the yaml, here is an example with some fields (https://raw.githubusercontent.com/bparticle/er301-hub/master/content/projects/accents.md) Not all of them are required, but the more the merrier I should think. Some fields have not been used yet, like the youtube links. Nevertheless, if you add them they will be used at some point.
 
 ## Ask me to add your files
 If you are not familiar or comfortable with GitHub and code, contact me on GitHub, or on the [Orthogonal Devices forum](https://forum.orthogonaldevices.com/) @bparticle, send over your files and data and I will gladly add them to the repository.
