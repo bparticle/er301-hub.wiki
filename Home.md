@@ -1,6 +1,6 @@
 # Welcome to the er301-hub wiki!
 
-`Disclaimer: this is a Beta version and the structure of the contributor's pages will change over time. I'm happy for you to contribute as long as you do it with a tester's attitude and you're fine with refactoring once or twice. While there are just a handful of projects I can update the contributions myself while I add functionalities.`
+`Disclaimer: this is a Beta version and the structure of the contributor's pages will change over time. I'm happy for you to contribute as long as you do it with a tester's attitude and you're fine with refactoring once or twice. That being said, while there are just a handful of projects I can update the contributions myself while adding functionalities or refactoring the metadata.`
 
 If you want to add your contributions to the ER-301 hub these are two ways to do it 
 
