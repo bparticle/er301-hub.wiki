@@ -1,0 +1,3 @@
+I'm just jotting a few thought down, so I won't forget to look into this. But anyone who stumbles upon this page with answers to to my questions, get in touch!
+
+In order to implement certain features we would need things like a *database system*, maybe *user authentication*, and so forth. Since we are using a very simple serverless, static site, we need extra services. I'm currently looking into [Strapi](https://strapi.io/), based on this comment https://github.com/nuxt/content/issues/37#issuecomment-665193675 in a Nuxt issues thread. Can we use this headless API server to get content in the hub? The only block seems the database. Does Netlify support nosql or Mongo or whatever system is cool right now? 
