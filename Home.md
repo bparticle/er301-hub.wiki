@@ -8,7 +8,7 @@ If you want to add your contributions to the ER-301 hub these are two ways to do
 the steps to follow:
 
 * Pull the repository
-* Add your files to the static assets folder **/static/packages**
+* Add your files to the static assets folder **/static/packages** and/or link your GitHub releases
 * Add a markdown file with metadata frontmatter in the content folder **/content/projects** (example below)
 * Don't forget to **reference your files** in the yaml otherwise they won't show up on the project page!
 * Submit a pull request so I can merge your changes in the master branch
