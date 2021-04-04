@@ -5,8 +5,8 @@ This list is fed from the OD forum's thread [package-management-distribution-org
 
 * Add **dependencies** as a required field
 * Refactor the firmware version data to be more useful programmatically
-* Link other repositories to track releases (ER-301 firmware, other developer's releases, etc.)
-* ~~Add YT video's to the project layout~~ **DONE**
+* ~~Link other repositories to track releases (ER-301 firmware, other developer's releases, etc.)~~ Link to latest GitHub release **added** in v0.4.02-beta
+* ~~Add YT video's to the project layout~~ **DONE** 
 * ~~Add markdown pages for separate unit instructions~~ **DONE**
 * ~~Make categories and units searchable on the home page~~ added in v0.2.00-beta
 
