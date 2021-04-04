@@ -13,10 +13,8 @@ the steps to follow:
 * Don't forget to **reference your files** in the yaml otherwise they won't show up on the project page!
 * Submit a pull request so I can merge your changes in the master branch
 
-About the yaml frontmatter, here is a raw file example for Accents (https://raw.githubusercontent.com/bparticle/er301-hub/master/content/projects/accents.md)
-*If you open this file in the UI, it will style the content so you can't really see what's going on* 
-
-Some fields have not been used yet, like the youtube links. They will be used at some point.
+About the project markdown file, here is a commented markdown file for an example project https://raw.githubusercontent.com/bparticle/er301-hub/master/content/projects/example.md
+*If you open this file in the UI, it will style the content so you can't really see what's going on* This project is not listed in the index but can be accessed directly on this URL https://er301-hub.netlify.app/projects/example
 
 It it is important to follow the syntax of the markdown frontmatter because we are using it for the search functionality, page routing and everything that makes the site work.
 
