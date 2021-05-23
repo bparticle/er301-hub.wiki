@@ -1,4 +1,7 @@
-I'm just jotting a few thought down, so I won't forget to look into this. But anyone who stumbles upon this page with answers to to my questions, get in touch!
+I'm just jotting a few thought down, so I won't forget to look into this. But if anyone who stumbles upon this page of lonesome musings is left with questions, answers or thought about them, do get in touch!
+
+## 23/05/2021
+Further testing with Strapi is very promising. I finished another project with the exact same basis (Nuxt + Nuxt content on Netlify) and successfully hooked it up to a Strapi API with a Mongo database, hosted on the free tier of Heroku. It's a tad slow, especially after an hour of inactivity when the API gets no requests (Heroku free tier goes to sleep) but it works like a charm and is much more user friendly than GitHub PR's.
 
 ## 04/04/2021
 Strapi needs hosting on a server that provides database options. Heroku is a popular option and has free tiers for small projects. First tests setting it up with PostgreSQL were unsuccessful though, but Heroku is still quite mysterious to me at the moment.
